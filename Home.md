@@ -1,5 +1,4 @@
-PROGRAMA DE CURSO PARA SER CONSIDERADO COMO 
-CURSO DE EXTENSIÓN DE FAMAF
+# PROGRAMA DE CURSO PARA SER CONSIDERADO COMO CURSO DE EXTENSIÓN DE FAMAF
  
 Profesor responsable de FAMAF: Edgardo Bonzi
 Profesores que dictarán el curso: Gabriela Grad, Francisco Tamarit, Oscar Reula, Edgardo Bonzi
