@@ -2,7 +2,7 @@
  
 Profesor responsable de FAMAF: Edgardo Bonzi  
 Profesores que dictarán el curso: Gabriela Grad, Francisco Tamarit, Oscar Reula, Edgardo Bonzi  
-Título del curso: Redes Neuronales con Python  
+## Título del curso: Redes Neuronales con Python  
 Objetivo: Comprender los conceptos fundamentales de las redes neuronales y su aplicación en diferentes campos programando con Python.
 Destinatarios: público en general.   
 Cupo: Sin cupo
