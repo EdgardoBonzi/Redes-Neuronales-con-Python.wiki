@@ -14,7 +14,8 @@ https://static.latexstudio.net/article/2018/0912/neuralnetworksanddeeplearning.p
 [https://www.haio.ir/app/uploads/2021/12/Neural-Networks-from-Scratch-in-Python-by-](https://www.haio.ir/app/uploads/2021/12/Neural-Networks-from-Scratch-in-Python-by-Harrison-Kinsley-Daniel-Kukiela-z-lib.org_.pdf)
 
 Duración, carga horaria y fechas estipuladas de las clases:   
-Ocho clases de 90 minutos cada una.  A dictarse entre el 5 de octubre y el 30 de noviembre del 2023.  
+### A dictarse entre el 5 de octubre y el 30 de noviembre del 2023. 
+Ocho clases de 90 minutos cada una.   
 Certificado: Se entregarán Certificado Electrónico de Participación.  
 Modalidad: Semipresencial online, Intensiva, con énfasis en aplicaciones.  
 Equipamiento necesario para el dictado: Se realizará el dictado de las clases por meet y Moodle. Los alumnos deberán usar sus computadoras y una cuenta de gmail. El software a utilizar es abierto y de uso libre.  
